@@ -20,39 +20,7 @@ Repository được tạo nhằm lưu trữ và quản lý các bài tập thự
 - Git
 - GitHub
 
-## 4. Cấu trúc thư mục
-
-BT_LapTrinhWeb_CaNhan/
-│
-├── Buoi01/
-├── Buoi02/
-├── Buoi03/
-├── Buoi04/
-├── Buoi05/
-├── Buoi06/
-├── Buoi07/
-├── Buoi08/
-├── Buoi09/
-│
-├── index.php
-├── about.php
-└── README.md
-
-## 5. Hướng dẫn chạy project trên máy cá nhân
-
-Bước 1: Cài đặt XAMPP.
-
-Bước 2: Khởi động Apache và MySQL.
-
-Bước 3: Đưa thư mục project vào thư mục htdocs.
-
-Bước 4: Mở project bằng Visual Studio Code.
-
-Bước 5: Truy cập trình duyệt:
-
-http://localhost/BT_LapTrinhWeb_CaNhan/
-
-## 6. Các dự án đã thực hiện
+## 4. Các dự án đã thực hiện
 
 ### Dự án 1: Hệ thống quản lý học bổng
 - Xây dựng hệ thống quản lý học bổng.
@@ -68,14 +36,14 @@ http://localhost/BT_LapTrinhWeb_CaNhan/
 - Xây dựng ứng dụng quản lý điểm rèn luyện.
 - Hỗ trợ quản lý thông tin và điểm rèn luyện sinh viên.
 
-## 7. Mục tiêu học tập
+## 5. Mục tiêu học tập
 - Nâng cao kiến thức lập trình Web.
 - Rèn luyện kỹ năng HTML, CSS và PHP.
 - Tìm hiểu và sử dụng MySQL.
 - Phát triển kỹ năng xây dựng ứng dụng quản lý dữ liệu.
 - Sử dụng Git và GitHub để quản lý mã nguồn.
 
-## 8. Thông tin tác giả
+## 6. Thông tin tác giả
 - Họ và tên: Đinh Thị Linh Chi
 - Mã sinh viên: 225001976
 - Lớp: CNTT D2025A
